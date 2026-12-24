@@ -122,10 +122,10 @@ multimodal_pdf_rag/
 ## 💡 Why Multimodal RAG?
 
 Standard RAG pipelines skip images entirely. For documents like:
-- Research papers with figures and graphs
-- Financial reports with charts
-- Technical manuals with diagrams
-- Medical reports with scans
+- Research papers with figures and graphs.
+- Financial reports with charts.
+- Technical manuals with diagrams.
+- Medical reports with scans.
 
 ...text-only RAG gives incomplete answers. This system ingests the full document — text and visuals — so nothing is missed.
 
